@@ -10,11 +10,11 @@ from app.services import (
     get_stats
 )
 
-app = FastAPI(title="URL Shortener Service")
+app = FastAPI(title="Short URL Service")
 
 @app.get("/")
 def home():
-    return {"message": "URL Shortener is running"}
+    return {"message": "Short URL Service is running"}
 
 # Create short URL
 @app.post("/shorten", response_model=URLResponse)
